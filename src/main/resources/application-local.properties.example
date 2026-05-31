@@ -1,0 +1,15 @@
+# Copy this file to application-local.properties (same folder).
+# application-local.properties is gitignored — never commit it.
+
+# MySQL
+spring.datasource.password=your_mysql_password
+
+# JWT — use a random string at least 32 characters
+jwt.secret=your-local-jwt-secret-key-min-32-chars
+
+# Gmail SMTP (optional — required for email notifications)
+spring.mail.username=your-email@gmail.com
+spring.mail.password=your-gmail-app-password
+
+# Where claim status emails are sent
+ics.notification.email=your-email@example.com

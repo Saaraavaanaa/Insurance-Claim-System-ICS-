@@ -1,0 +1,179 @@
+[
+  {
+    "policyType": "HEALTH",
+    "coverageAmount": 500000,
+    "startDate": "2026-01-01",
+    "endDate": "2027-01-01",
+    "userEmail": "cxuser1@example.com",
+    "policyCoverage": [
+      {
+        "coverageType": "HOSPITALIZATION",
+        "coverageAmount": 300000,
+        "waitingPeriodDays": 30
+      },
+      {
+        "coverageType": "MEDICINE",
+        "coverageAmount": 100000,
+        "waitingPeriodDays": 15
+      }
+    ],
+    "policyMembers": [
+      {
+        "name": "Saravana",
+        "relationship": "SELF",
+        "age": 25,
+        "gender": "MALE"
+      }
+    ],
+    "premiumPayments": {
+      "premiumAmount": 12000,
+      "transactionReference": "TXN1001"
+    }
+  },
+
+  {
+    "policyType": "HEALTH",
+    "coverageAmount": 750000,
+    "startDate": "2026-02-01",
+    "endDate": "2027-02-01",
+    "userEmail": "cxuser2@example.com",
+    "policyCoverage": [
+      {
+        "coverageType": "SURGERY",
+        "coverageAmount": 500000,
+        "waitingPeriodDays": 45
+      },
+      {
+        "coverageType": "ICU",
+        "coverageAmount": 200000,
+        "waitingPeriodDays": 20
+      }
+    ],
+    "policyMembers": [
+      {
+        "name": "Priya",
+        "relationship": "SELF",
+        "age": 28,
+        "gender": "FEMALE"
+      },
+      {
+        "name": "Arun",
+        "relationship": "SPOUSE",
+        "age": 31,
+        "gender": "MALE"
+      }
+    ],
+    "premiumPayments": {
+      "premiumAmount": 18000,
+      "transactionReference": "TXN1002"
+    }
+  },
+
+  {
+    "policyType": "HEALTH",
+    "coverageAmount": 1000000,
+    "startDate": "2026-03-01",
+    "endDate": "2027-03-01",
+    "userEmail": "cxuser3@example.com",
+    "policyCoverage": [
+      {
+        "coverageType": "CANCER_CARE",
+        "coverageAmount": 700000,
+        "waitingPeriodDays": 90
+      },
+      {
+        "coverageType": "MEDICAL_TESTS",
+        "coverageAmount": 200000,
+        "waitingPeriodDays": 10
+      }
+    ],
+    "policyMembers": [
+      {
+        "name": "Kumar",
+        "relationship": "SELF",
+        "age": 40,
+        "gender": "MALE"
+      }
+    ],
+    "premiumPayments": {
+      "premiumAmount": 25000,
+      "transactionReference": "TXN1003"
+    }
+  },
+
+  {
+    "policyType": "HEALTH",
+    "coverageAmount": 600000,
+    "startDate": "2026-04-01",
+    "endDate": "2027-04-01",
+    "userEmail": "cxuser4@example.com",
+    "policyCoverage": [
+      {
+        "coverageType": "DENTAL",
+        "coverageAmount": 100000,
+        "waitingPeriodDays": 20
+      },
+      {
+        "coverageType": "GENERAL_CHECKUP",
+        "coverageAmount": 50000,
+        "waitingPeriodDays": 5
+      }
+    ],
+    "policyMembers": [
+      {
+        "name": "Anitha",
+        "relationship": "SELF",
+        "age": 32,
+        "gender": "FEMALE"
+      },
+      {
+        "name": "Rahul",
+        "relationship": "CHILD",
+        "age": 6,
+        "gender": "MALE"
+      }
+    ],
+    "premiumPayments": {
+      "premiumAmount": 15000,
+      "transactionReference": "TXN1004"
+    }
+  },
+
+  {
+    "policyType": "HEALTH",
+    "coverageAmount": 850000,
+    "startDate": "2026-05-01",
+    "endDate": "2027-05-01",
+    "userEmail": "cxuser5@example.com",
+    "policyCoverage": [
+      {
+        "coverageType": "MATERNITY",
+        "coverageAmount": 300000,
+        "waitingPeriodDays": 180
+      },
+      {
+        "coverageType": "NEWBORN_CARE",
+        "coverageAmount": 200000,
+        "waitingPeriodDays": 0
+      }
+    ],
+    "policyMembers": [
+      {
+        "name": "Vignesh",
+        "relationship": "SELF",
+        "age": 30,
+        "gender": "MALE"
+      },
+      {
+        "name": "Divya",
+        "relationship": "SPOUSE",
+        "age": 27,
+        "gender": "FEMALE"
+      }
+    ],
+    "premiumPayments": {
+      "premiumAmount": 22000,
+      "transactionReference": "TXN1005"
+    }
+  }
+]
